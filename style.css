@@ -9,7 +9,7 @@
     box-sizing: border-box;
 }
 
-• { box-sizing: border-box; margin: 0; padding: 0; }
+
 
 body {
     background-color: #000; 
@@ -139,7 +139,8 @@ header {
 .p1 { 
     transform: rotate(-10deg); 
     top: 170px; 
-    left: 56%; 
+    left: 56%;
+    z-index: 1; 
 }
 
 
@@ -155,12 +156,14 @@ header {
     transform: rotate(-5deg);
     bottom: 1750px; 
     left: 78%; 
+    z-index: 3;
 }
 
 .p4 {
     transform: rotate(10deg); 
     top: 330px; 
-    left: 59%;     
+    left: 59%;
+    z-index: 2;     
 }
 
 .categories {
@@ -261,6 +264,7 @@ header {
     height: auto;
     position: absolute;
     z-index: 1;
+
 }
 
 
