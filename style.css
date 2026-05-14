@@ -76,16 +76,25 @@ header {
     
 }
 
+.icon__button {
+    border: none;
+    background: transparent;    
+}
+
 .person__icon {
     height: 75px;
     width: auto;
     margin-bottom: 13px;
+    border: none;
+    background: transparent;
     
 }
 
 .bag__icon {
     height: 90px;
     width: auto;
+    border: none;
+    background: transparent;
     
     
 }
@@ -122,7 +131,7 @@ header {
     
 }
 
-.hero__title--add {
+.hero__title-add {
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -143,7 +152,7 @@ header {
 }
 
 
-.hero__img--1 { 
+.hero__img-1 { 
     transform: rotate(-10deg); 
     top: 170px; 
     left: 56%;
@@ -151,7 +160,7 @@ header {
 }
 
 
-.hero__img--2 { 
+.hero__img-2 { 
     transform: rotate(7deg); 
     top: 160px; 
     right: 10%; 
@@ -159,14 +168,14 @@ header {
 }
 
 
-.hero__img--3 { 
+.hero__img-3 { 
     transform: rotate(-5deg);
     top: 350px; 
     left: 78%; 
     z-index: 3;
 }
 
-.hero__img--4 {
+.hero__img-4 {
     transform: rotate(10deg); 
     top: 330px; 
     left: 59%;
@@ -197,6 +206,22 @@ header {
     overflow-x: auto;
 }
 
+.img-list {
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
+    gap: 12px; padding: 0; 
+    list-style: none; }
+
+
+.img-list img { 
+    width: 100%; 
+    height: 140px; 
+    object-fit: cover; 
+    display: block; 
+    border-radius: 6px; 
+}    
+
+
 .product-card { 
     height: 250px;
     width: 200px; 
@@ -218,15 +243,17 @@ header {
     
 }
 
-.product__grid--heart {
+.product__grid-heart {
     position: absolute;
     top: 10px;
     right: 10px;
     color: rgb(206, 144, 164);
+    border: none;
+    background: transparent;
 }
 
 
-.product__grid--img {
+.product__grid-img {
     width: 100%;
     height: auto;
     bottom: 10px; 
@@ -235,7 +262,7 @@ header {
     
 }
 
-.product__grid--title {
+.product__grid-title {
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -244,7 +271,7 @@ header {
 
 }
 
-.product__grid--price {
+.product__grid-price {
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -279,7 +306,7 @@ header {
 
 
 
-.subscribe__section--h2 {
+.subscribe__section-h2 {
     margin-left: 220px;
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
@@ -291,7 +318,7 @@ header {
     color: #333;
 }
 
-.subscribe__section--p {
+.subscribe__section-p {
     position: absolute;
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
@@ -302,7 +329,7 @@ header {
     font-size: 10px;
 }
 
-.subscribe__section--br {
+.subscribe__section-br {
     top: 5000px;
     font-size: 15px;
     letter-spacing: 0.5px;
@@ -317,7 +344,7 @@ header {
     margin: 0 auto;
 }
 
-.input__wrapper--tittle {
+.input__wrapper-tittle {
     width: 100%;
     padding: 10px 15px;
     border: 1px solid #000000;
@@ -338,7 +365,7 @@ header {
     color: #000000;
 }
 
-.page__container--img {
+.page__container-img {
     position: relative;
     margin-left: 950px;
     margin-top: -91px;
@@ -358,14 +385,14 @@ header {
     max-height: 500px;
 }
 
-.bust__left--img {
+.bust__left-img {
     margin-left: -70px;
     width: 550px;
     height: auto;
     transform: rotate(45deg);
 }
 
-.bust__right--img {
+.bust__right-img {
     margin-right: 150px;
     width: 550px;
     height: auto;
@@ -416,7 +443,7 @@ header {
     width: 130px;
 }
 
-.logo__wrapp--img {
+.logo__wrapp-img {
     width: 100%;
     aspect-ratio: 1 / 1.2;
     background-color: #fff;
@@ -428,7 +455,7 @@ header {
     
 }
 
-.logo__wrap--tittle {
+.logo__wrap-tittle {
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     letter-spacing: 3px;
@@ -438,19 +465,19 @@ header {
 }
 
 
-.category__card--grey { 
+/* .category__card-grey { 
     background-color: #a3a3a3;
 }
 
-.category__card--pink-card { 
+.category__card-pink-card { 
     background-color: #000; 
     border: none; 
-}
+} */
 
 
     
 
-.nav__btn--prev {
+.nav__btn-prev {
     width: 30px;
     height: 30px;
     border-radius: 50%;
@@ -463,7 +490,7 @@ header {
     justify-content: center;
 }
 
-.nav__btn--next {
+.nav__btn-next {
     width: 30px;
     height: 30px;
     border-radius: 50%;
@@ -507,7 +534,7 @@ header {
     margin-bottom: 30px;
 }
 
-.about__header--tittle {
+.about__header-tittle {
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -528,7 +555,7 @@ header {
     text-align: justify;
 }
 
-.about__content--text {
+.about__content-text {
     margin-bottom: 15px;
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
@@ -544,7 +571,7 @@ header {
     background-color: #f9f9f9;
 }
 
-.faq__section--tittle {
+.faq__section-tittle {
     text-align: center;
     font-size: 24px;
     margin-bottom: 40px;
@@ -564,7 +591,7 @@ header {
     overflow: hidden;
 }
 
-.faq__item--question {
+.faq__item-question {
     margin-bottom: 15px;
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
@@ -584,11 +611,11 @@ header {
 }
 
 
-.faq__item--question:hover {
+.faq__item-question:hover {
     color: #c3d3dc;
 }
 
-.faq__itme--arrow {
+.faq__itme-arrow {
     font-size: 18px;
     transition: transform 0.3s ease;
 }
@@ -606,7 +633,7 @@ header {
 
 }
 
-.nav__link--text {
+.nav__link-text {
     color: white;
     margin-bottom: 15px;
     font-family: 'Montserrat', sans-serif;
